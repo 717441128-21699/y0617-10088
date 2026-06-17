@@ -1,0 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Quicksand:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "Noto Sans SC", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    background-color: #fffbf5;
+    color: #3d2c1e;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Quicksand", system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center px-5 py-2.5 rounded-xl font-medium transition-all duration-200 font-display;
+  }
+  .btn-primary {
+    @apply btn bg-primary-500 text-white hover:bg-primary-600 shadow-sm;
+  }
+  .btn-secondary {
+    @apply btn bg-warm-100 text-warm-900 hover:bg-warm-200;
+  }
+  .btn-ghost {
+    @apply btn hover:bg-warm-100 text-warm-800;
+  }
+  .btn-outline {
+    @apply btn border-2 border-primary-300 text-primary-600 hover:bg-primary-50;
+  }
+  .card {
+    @apply bg-white rounded-2xl shadow-soft border border-warm-100;
+  }
+  .input {
+    @apply w-full px-4 py-3 rounded-xl border-2 border-warm-200 bg-white text-warm-900 placeholder-warm-600 focus:outline-none focus:border-primary-400 focus:ring-2 focus:ring-primary-100 transition-all duration-200;
+  }
+  .tag {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium;
+  }
+  .tag-primary {
+    @apply tag bg-primary-100 text-primary-700;
+  }
+  .tag-accent {
+    @apply tag bg-accent-100 text-accent-700;
+  }
+  .tag-warm {
+    @apply tag bg-warm-200 text-warm-800;
+  }
+  .avatar {
+    @apply rounded-full object-cover border-2 border-white shadow-soft;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
